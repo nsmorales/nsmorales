@@ -21,9 +21,10 @@ Software Engineer working on Data Platforms.
 - 3D Printing
 
 ### Currently Reading
-- A Parade Of Horribles (Dungeon Crawler Carl)
 - The Picture of Dorian Gray
 - Elixir in Action
+- The Reverse Centaur's Guide to Life After AI
+- The Colour of Magic ( Discworld #1)
 
 ### Trying To Learn
 - Japanese (About the third time in the last 10 years)
