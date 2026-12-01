@@ -23,8 +23,8 @@ Software Engineer working on Data Platforms.
 ### Currently Reading
 - The Picture of Dorian Gray
 - Elixir in Action
-- The Reverse Centaur's Guide to Life After AI
-- The Colour of Magic ( Discworld #1)
+- Inventing The Renaissance
+- Nemesis Games ( Expanse #5)
 
 ### Trying To Learn
 - Japanese (About the third time in the last 10 years)
