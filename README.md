@@ -21,10 +21,9 @@ Software Engineer working on Data Platforms.
 - 3D Printing
 
 ### Currently Reading
-- The Picture of Dorian Gray
 - Elixir in Action
 - Inventing The Renaissance
-- Nemesis Games ( Expanse #5)
+- Kingdoms of Death (Sun Eater #4)
 
 ### Trying To Learn
 - Japanese (About the third time in the last 10 years)
